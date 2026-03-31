@@ -1,0 +1,268 @@
+@font-face{
+    font-family:dm-sans;
+    src: url("../font/DMSans-VariableFont_opsz\,wght.ttf");
+}
+@font-face{
+    font-family:bodoniFLF;
+    src: url("../font/BodoniFLF-Roman.ttf");
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #EAE9E4;
+}
+
+body,html{
+    overflow-x: hidden;
+}
+
+:root{
+    --heading-font:bodoniFLF;
+    --sec-font:dm-sans;
+    --primary-color:#644135;
+    --white-color:#FFFFFF;
+    --text-color:#000000;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+.container{
+    max-width: 1704px !important;
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+a {
+  display: inline-block;
+  text-decoration: none !important;
+}
+
+.sub-title{
+  font-family: var(--sec-font);
+    font-weight: 500;
+    font-size: 20px;
+    margin-bottom: 30px;
+  color: #000000;
+}
+
+.title1{
+    font-size: 48px;
+    font-weight: 400;
+    font-family: var(--heading-font);
+    max-width: 500px;
+    margin-bottom: 30px;
+}
+
+.title2{
+    font-size: 48px;
+    font-weight: 400;
+    font-family: var(--heading-font);
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    color: var(--primary-color);
+}
+
+p{
+    font-family: var(--sec-font);
+    font-size: 18px;
+    font-weight: 400;
+    color: #000000;
+    max-width: 654px;
+}
+
+/* HEADER SECTION */
+
+.hdr-top{
+    background:var(--primary-color) ;
+    padding: 15px 0;
+    color: var(--white-color);
+    
+}
+
+.top-title2{
+    border-bottom: 1px solid #FFFFFF;
+}
+
+.top-title2, .top-title1{
+    font-family: var(--sec-font);
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.hdr-btm{
+    padding: 20px 0;
+}
+
+.nav-logo{
+    max-width: 50px;
+}
+
+.nav-logo> img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.nav-item{
+    margin-right: 50px;
+}
+.nav-link{
+    color: var(--text-color);
+}
+.nav-link.active{
+    color: var(--primary-color) !important;
+}
+
+.nav-link:hover{
+    color: var(--primary-color);
+}
+
+/* .nav-icon{
+    margin-right: 10px;
+} */
+
+/* BANNER SECTION */
+
+.bnr-sec{
+    background: url('../assets/bnr-bg.png') no-repeat center/cover;
+    
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bnr-cntn{
+    text-align: center;
+    color: var(--white-color);
+
+}
+
+.bnr-sub-title{
+    font-family: var(--sec-font);
+    font-weight: 500;
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.secondary-btn{
+    color: var(--primary-color);
+    background: #EAE9E4;
+    font-family: var(--sec-font);
+    font-size: 16px;
+    font-weight: 500;
+    padding: 10px 20px;
+}
+
+/* ABOUT SECTION */
+
+.about-sec{
+    padding: 120px 0;
+}
+
+/* left side */
+
+
+.left-img-card{
+    max-width: 654px;
+    margin-bottom: 30px;
+}
+
+.left-img-card>img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.left-cntn p{
+    margin-bottom: 30px;
+}
+.primary-btn{
+    background: var(--primary-color);
+    color: var(--white-color);
+    font-family: var(--sec-font);
+    font-size: 16px;
+    font-weight: 500;
+    padding: 10px 20px;
+}
+
+/* right side */
+
+.right-img-card{
+    max-width: 793px;
+}
+
+.right-img-card>img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.right-cntn .title2{
+    max-width: 500px;
+}
+
+/* CATEGORIES SECTION */
+
+.categorie-cntn>.sub-title{
+   text-align: center;
+}
+
+.categorie-cntn .title2{
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* media responsive */
+
+@media screen and (max-width:1400px){
+    .nav-item{
+        margin: auto;
+    }
+
+    .nav-btn{
+        display: flex;
+        justify-content: center;
+    }
+}
+@media screen and (max-width:767px){
+ .about-cntn .row{
+        flex-wrap: wrap-reverse;
+    }
+
+    .left-cntn{
+       margin-top: 20px; 
+    }
+}
+
+
+@media screen and (max-width:576px){
+    .top-title1, .top-title2{
+        font-size: 13px;
+    }
+
+    .bnr-sub-title{
+        font-size: 16px;
+        margin-bottom: 25px;
+    }
+    .title1{
+        font-size: 29px;
+         margin-bottom: 25px;       
+    }
+   
+.title2{
+    font-size: 32px;
+}
+p{
+    font-size: 16px;
+}
+}

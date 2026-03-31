@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- BOOTSTRAP CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <!-- CUSTOM CSS -->
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- HEADER SECTION -->
+
+    <header class="hdr-sec">
+      <!-- HEADER-TOP -->
+
+      <div class="hdr-top">
+        <div class="top-text d-flex justify-content-center">
+          <div class="top-title1">FALL FOR IT.</div>
+          <div class="top-title2">SHOP THE FALL COLLECTION</div>
+        </div>
+      </div>
+
+      <!-- HEADER-BOTTOM -->
+
+      <div class="hdr-btm">
+        <nav class="navbar navbar-expand-xxl">
+          <div class="hdr-container container-fluid d-flex align-items-center">
+            <!-- LOGO -->
+            <a class="nav-logo" href="#">
+              <img src="./assets/nav-logo.png" alt="" />
+            </a>
+
+            <!-- TOGGLER (RIGHT SIDE) -->
+            <button
+              class="navbar-toggler ms-auto"
+              type="button"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#offcanvasNavbar"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- OFFCANVAS -->
+            <div
+              class="offcanvas offcanvas-end"
+              tabindex="-1"
+              id="offcanvasNavbar"
+            >
+              <div class="offcanvas-header">
+                <button
+                  type="button"
+                  class="btn-close ms-auto"
+                  data-bs-dismiss="offcanvas"
+                ></button>
+              </div>
+
+              <div class="offcanvas-body">
+                <ul
+                  class="navbar-nav mx-auto align-items-center text-uppercase"
+                >
+                  <li class="nav-item">
+                    <a class="nav-link active" href="#">Home</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">New!</a>
+                  </li>
+
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Home Décor</a>
+                  </li>
+
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Dining & Entertainment</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">Bed & Bath</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">SALE</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">INSPIRATION</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="#">OUR STORY</a>
+                  </li>
+                </ul>
+                <div
+                  class="nav-btn d-lg-flex align-items-center ms-lg-3 mt-3 mt-lg-0"
+                >
+                  <a href="#" class="nav-icon me-2">
+                    <svg
+                      width="18"
+                      height="24"
+                      viewBox="0 0 18 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M12.75 8.25C12.75 4.38401 10.9591 0.75 8.75 0.75C6.54086 0.75 4.75 4.38401 4.75 8.25"
+                        stroke="#141B34"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M4.75 8.25H12.75C14.6356 8.25 15.5784 8.25 16.1642 8.83579C16.75 9.42157 16.75 10.3644 16.75 12.25V16.25C16.75 19.5498 16.75 21.1997 15.7249 22.2249C14.6997 23.25 13.0498 23.25 9.75 23.25H7.75C4.45017 23.25 2.80025 23.25 1.77513 22.2249C0.75 21.1997 0.75 19.5498 0.75 16.25V12.25C0.75 10.3644 0.75 9.42157 1.33579 8.83579C1.92157 8.25 2.86438 8.25 4.75 8.25Z"
+                        stroke="#141B34"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                  <a href="#" class="nav-icon me-2">
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M20.8401 4.61012C20.3294 4.09912 19.7229 3.69376 19.0555 3.4172C18.388 3.14064 17.6726 2.99829 16.9501 2.99829C16.2276 2.99829 15.5122 3.14064 14.8448 3.4172C14.1773 3.69376 13.5709 4.09912 13.0601 4.61012L12.0001 5.67012L10.9401 4.61012C9.90843 3.57842 8.50915 2.99883 7.05012 2.99883C5.59109 2.99883 4.19181 3.57842 3.16012 4.61012C2.12843 5.64181 1.54883 7.04108 1.54883 8.50012C1.54883 9.95915 2.12843 11.3584 3.16012 12.3901L4.22012 13.4501L12.0001 21.2301L19.7801 13.4501L20.8401 12.3901C21.3511 11.8794 21.7565 11.2729 22.033 10.6055C22.3096 9.93801 22.4519 9.2226 22.4519 8.50012C22.4519 7.77763 22.3096 7.06222 22.033 6.39476C21.7565 5.7273 21.3511 5.12087 20.8401 4.61012Z"
+                        stroke="black"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                  <a href="" class="nav-icon me-2">
+                    <svg
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M20 21V19C20 17.9391 19.5786 16.9217 18.8284 16.1716C18.0783 15.4214 17.0609 15 16 15H8C6.93913 15 5.92172 15.4214 5.17157 16.1716C4.42143 16.9217 4 17.9391 4 19V21"
+                        stroke="black"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                      <path
+                        d="M12 11C14.2091 11 16 9.20914 16 7C16 4.79086 14.2091 3 12 3C9.79086 3 8 4.79086 8 7C8 9.20914 9.79086 11 12 11Z"
+                        stroke="black"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HEADER SECTION END HERE -->
+
+    <main>
+      <!-- BANNER SECTION -->
+
+      <section class="bnr-sec">
+        <div class="container-fluid">
+          <div class="bnr-cntn">
+            <div class="bnr-sub-title">LAYER IN THE SEASON</div>
+            <h1 class="title1 mx-auto">SHEA'S FALL BEDDING FAVORITES</h1>
+
+            <div class="bnr-btn">
+              <a href="" class="secondary-btn">SHOP NOW</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BANNER SECTION END HERE -->
+
+      <!-- ABOUT US SECTION -->
+
+      <section class="about-sec">
+        <div class="container">
+          <div class="about-cntn">
+            <div class="row">
+              <div class="col-md-6 col-12">
+                <div class="left-cntn">
+                  <div class="left-img-card">
+                    <img src="./assets/left-img-about.png" alt="" />
+                  </div>
+
+                  <p>
+                    Lorem ipsum dolor sit amet consectetur. Nisi vel eleifend ac
+                    felis et sem ut libero. Vel etiam amet nec semper
+                    ullamcorper eu. Egestas diam arcu libero proin pretium egeta
+                    penatibus amet.
+                  </p>
+
+                  <a href="" class="primary-btn">SHOP NOW</a>
+                </div>
+              </div>
+
+              <div class="col-md-6 col-12">
+                <div class="right-cntn">
+
+                    <div class="sub-title">ABOUT US</div>
+                    <h2 class="title2">
+                        Craftsmanship & Sustainability
+                    </h2>
+                    <div class="right-img-card">
+                        <img src="./assets/right-img-about.png" alt="">
+                    </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT US SECTION END HERE -->
+
+      <!-- CATEGORIES SECTION -->
+
+      <section class="categorie-sec">
+        <div class="container">
+            <div class="categorie-cntn">
+                <div class="sub-title">CATEGORIES</div>
+                <h2 class="title2">
+                    SHOP BY CATEGORIES
+                </h2>
+            </div>
+        </div>
+      </section>
+      <!-- CATEGORIES SECTION END HERE-->
+    </main>
+
+    <!-- BOOTSTRAP JS -->
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
